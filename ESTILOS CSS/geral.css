@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+body{
+font-family:'Montserrat',sans-serif;
+}
+
+.logo img{
+    width: 100%;
+    height: 50px;
+
+}
+
+header nav{
+    background:rgb(14, 14, 14);
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+
+header div:first-child{
+    margin-left: 50px;
+}
+
+.facebook, 
+.instagram,
+.youtube,
+.spotify{
+    color: white;
+    text-decoration: none;
+    transition: .30s ease;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+
+.instagram:hover, 
+.facebook:hover,
+.youtube:hover,
+.spotify:hover{
+    transform: translateY(-3px);
+}
+.facebook{
+    background-color: rgb(57, 57, 254);
+
+}
+
+.instagram{
+    background-color: #e1306c;
+ 
+  
+}
+
+.youtube{
+    background-color: #ff0000;
+  
+}
+
+.spotify{
+    background-color: #1db954;
+}
+

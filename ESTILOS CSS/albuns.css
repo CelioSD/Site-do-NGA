@@ -1,0 +1,46 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.banner{
+    width: 100%;
+    height: 60vh;
+    object-fit: cover;
+}
+
+.banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.album-link{
+    text-decoration: none;
+    transition: 0.4s;
+}
+
+.card img{
+    height: 350px;
+    object-fit: cover;
+}
+
+
+.card{
+    position: relative;
+    transition: .35s ease;
+    will-change: transform;
+    border: none;
+    overflow: hidden;
+}
+
+.card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+
+.badge{
+position:absolute;
+top:15px;
+right:15px;
+}
